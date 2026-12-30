@@ -1,0 +1,28 @@
+[package]
+name = "viper-outfit-swap"
+description = "Swap into the clothes of someone who is down, and leave them in their underwear."
+version = "0.6.5"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace]
+
+[lib]
+name = "viper_outfit_swap"
+crate-type = ["cdylib"]
+
+[dependencies]
+viper = { git = "https://gitlab.com/viper-mods-group/viper", rev = "ccc29904d46075e29bb124cf489ebd71b4f67c0e" }
+viper-rt = { git = "https://gitlab.com/viper-mods-group/viper", rev = "ccc29904d46075e29bb124cf489ebd71b4f67c0e" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+debug = false
+strip = true

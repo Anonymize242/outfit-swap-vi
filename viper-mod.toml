@@ -1,0 +1,6 @@
+id = "outfit-swap"
+dll = "viper_outfit_swap.dll"
+name = "Outfit Swap"
+description = "Swap into the clothes of someone who is down, and leave them in their underwear."
+license = "GPL-3.0-or-later"
+abi = 2
